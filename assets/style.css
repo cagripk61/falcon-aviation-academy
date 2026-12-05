@@ -121,7 +121,7 @@ header{position:sticky;top:0;z-index:50}
 nav.main-nav{position:fixed;top:0;right:0;height:100dvh;width:min(300px,82vw);background:#fff;z-index:70;flex-direction:column;flex-wrap:nowrap;overflow-y:auto;padding:76px 20px 24px;gap:4px;box-shadow:-18px 0 44px rgba(4,16,31,.25);transform:translateX(105%);transition:transform .28s ease}
 nav.main-nav.open{transform:none}
 nav.main-nav a{background:none;border-radius:14px;padding:13px 14px;font-size:1.02rem;border-bottom:1px solid var(--line)}
-.nav-overlay{position:fixed;inset:0;background:rgba(7,26,46,.45);z-index:65;opacity:0;pointer-events:none;transition:opacity .28s}
+.nav-overlay{position:fixed;inset:0;background:rgba(7,26,46,.45);z-index:45;opacity:0;pointer-events:none;transition:opacity .28s}
 .nav-overlay.open{opacity:1;pointer-events:auto}
 .hero{padding:26px 0 28px;border-radius:0 0 28px 28px}
 .hero-grid{gap:18px}

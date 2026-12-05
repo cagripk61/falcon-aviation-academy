@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconaviationacademy.us/sitemap.xml

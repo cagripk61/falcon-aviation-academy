@@ -13,6 +13,7 @@
     { k: ['part 61', 'part 141', 'about', 'nonprofit', 'club'], a: 'Falcon Aviation Academy is a Cowtown Flying Club flight-training project: a 10-year nonprofit organization offering affordable Part 61 training at Hicks Airfield. <a href="/about/">About us</a>' },
     { k: ['hello', 'hi', 'hey'], a: 'Hello! Ask me about discovery flights, training packages, our fleet, or location.' }
   ];
+  ANSWERS.unshift({ k: ['pic', 'time building', 'time-building', 'international', 'abroad', 'foreign'], a: 'International pilots can build PIC time in our RV-12iS (N616TF) with full glass cockpit and autopilot, at incredible unpublished prices. <a href="/pic-time-building/">See PIC Time Building</a> and send the short form for a personal offer.' });
   var FALLBACK = 'I don’t have that answer yet. Call <a href="tel:+18174753583">+1 (817) 475-3583</a> or email <a href="mailto:falconaviationac@gmail.com">falconaviationac@gmail.com</a> and we will help you directly.';
   var launcher = document.createElement('button');
   launcher.className = 'chat-launcher';

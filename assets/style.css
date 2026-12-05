@@ -19,6 +19,7 @@ section{padding:70px 0}.lead{color:var(--muted);max-width:800px;font-size:1.08re
 .photo:after{content:"✈";position:absolute;right:18px;bottom:4px;font-size:5.2rem;color:rgba(255,255,255,.85);transform:rotate(8deg)}
 .photo span{position:absolute;left:14px;bottom:12px;background:rgba(7,24,46,.72);color:#fff;padding:4px 10px;border-radius:999px;font-size:.78rem;font-weight:700}
 .avatar{height:190px;border-radius:16px;margin:-6px -6px 18px;background:linear-gradient(145deg,#d9ecff,#7cc4ff);display:grid;place-items:center;font-size:3rem;font-weight:900;color:var(--navy)}
+.package-card .price{font-size:2.1rem;font-weight:900;color:var(--navy);line-height:1.1;margin:6px 0}.package-card.featured{border:2px solid var(--gold)}.package-grid{grid-template-columns:repeat(3,1fr)}
 .tag{color:var(--blue);font-weight:850;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem}.tail{font-weight:800;color:var(--navy)}
 table{width:100%;border-collapse:collapse;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 12px 32px rgba(7,24,46,.06)}th,td{padding:16px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--navy);color:#fff}td.price{font-weight:850;color:var(--navy);white-space:nowrap}
 .note{background:#fff7e6;border:1px solid #f2d492;border-radius:18px;padding:20px 22px;margin-top:26px}.dark{background:var(--navy);color:#fff}.dark .lead{color:#c9d9e8}.dark .card{color:var(--ink)}
@@ -52,7 +53,7 @@ h2{font-size:1.75rem}
 .offer .price{font-size:2.2rem}
 section{padding:44px 0}
 .lead{font-size:1rem}
-.grid{grid-template-columns:1fr;gap:14px;margin-top:22px}
+.grid,.package-grid{grid-template-columns:1fr;gap:12px;margin-top:20px}
 .card{padding:20px}
 .photo{height:110px}
 .offer li{margin:4px 0}
@@ -72,12 +73,18 @@ footer{padding:34px 0}
 .brand span{font-size:.56rem;letter-spacing:.1em}
 .topbar{display:none}
 .hero{padding:34px 0 32px}
-h1{font-size:2.05rem}
+h1{font-size:1.95rem}
+.hero p{font-size:.98rem}
+.lead{font-size:.98rem}
+.card{padding:18px}
+.photo{height:100px}
+.offer{padding:18px}
+.offer .price{font-size:2rem}
 h2{font-size:1.55rem}
 .btn{padding:12px 16px}
 .offer{padding:20px}
 .offer ul{padding-left:18px}
-section{padding:38px 0}
+section{padding:34px 0}
 }
 
 .brand-logo{background-image:url(logo.svg)}

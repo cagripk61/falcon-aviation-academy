@@ -108,7 +108,7 @@ section{padding:34px 0}
 .chat-quick{display:flex;flex-wrap:wrap;gap:8px;padding:10px 14px;background:#fff;border-top:1px solid var(--line)}
 .chat-quick button{background:#eef4fa;color:var(--blue);border:0;border-radius:999px;padding:8px 13px;font:inherit;font-size:.85rem;font-weight:700;cursor:pointer}
 .chat-form{display:flex;gap:8px;padding:12px 14px;background:#fff;border-top:1px solid var(--line)}
-.chat-form input{flex:1;padding:11px 15px}
+.chat-form input{flex:1;padding:11px 15px;font-size:16px}
 .chat-form button{background:linear-gradient(135deg,#d14a30,var(--gold));color:#fff;border:0;border-radius:999px;padding:0 20px;font:inherit;font-weight:800;cursor:pointer}
 @media(max-width:480px){.chat-panel{right:12px;bottom:78px}.chat-launcher{right:12px;bottom:14px;padding:13px 19px}}
 
@@ -191,7 +191,7 @@ th{background:#171717}
 .note{background:#f8f8f8;border:1px solid #ececec;border-radius:8px}
 .dark{background:#171717;border-radius:0}
 .dark .lead{color:#cfcfcf}
-input,select,textarea{border:1px solid #ddd;border-radius:5px;background:#fff}
+input,select,textarea{border:1px solid #ddd;border-radius:5px;background:#fff;font-size:16px}
 input:focus,select:focus,textarea:focus{border-color:#171717;box-shadow:none}
 .faq details{border:1px solid #ececec;border-radius:8px;box-shadow:none}
 .faq summary{font-weight:500}

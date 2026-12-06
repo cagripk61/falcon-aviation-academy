@@ -25,7 +25,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 input{font-family:inherit}
 img{display:block;max-width:100%}
 .wrap{width:1118px;max-width:calc(100% - 96px);margin:0 auto}
-.label{font-size:15px;text-transform:uppercase;letter-spacing:2px;color:var(--muted)}
+.label{font-size:15px;text-transform:uppercase;letter-spacing:2px;color:#6b6b6b}
 .arrow{width:16px;height:16px;flex-shrink:0;transition:transform .18s}
 a:hover>.arrow,a:hover .arrow{transform:translateX(4px)}
 /* Header */
@@ -69,7 +69,7 @@ section{padding:130px 0}
 .row h3{font-size:clamp(30px,4vw,44px);font-weight:500;letter-spacing:-2px;line-height:1.1}
 .row p{margin-top:12px;font-size:18px;line-height:1.55;color:#333;max-width:640px}
 .row .arrow{margin-top:16px}
-.banner{position:relative;height:min(720px,80svh);overflow:hidden;background:#bdc7cc}
+.banner{position:relative;height:min(480px,52svh);overflow:hidden;background:#bdc7cc}
 .banner img{width:100%;height:100%;object-fit:cover}
 .banner h2{position:absolute;right:36px;top:50%;transform:translateY(-50%);font-size:clamp(52px,9vw,96px);font-weight:500;letter-spacing:-5px;color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.3)}
 .fleet-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:56px 48px;margin-top:56px}
@@ -148,7 +148,7 @@ section{padding:84px 0}
 <span class="brand-name">Falcon<small>Aviation Academy</small></span>
 </a>
 <div class="top-actions">
-<a class="circle-btn" href="tel:+18174753583" aria-label="Call Falcon Aviation Academy">☎</a>
+<a class="circle-btn" href="tel:+18174753583" aria-label="Call Falcon Aviation Academy"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
 <button class="circle-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
 </div>
 </div></div>
@@ -191,17 +191,16 @@ section{padding:84px 0}
 <div class="label">Training Programs</div>
 <div class="rows">
 <a class="row" href="discovery-flight/"><div><h3>Discovery Flight</h3><p>One hour, $189 all-in. Meet your instructor and the aircraft, see Hicks Airfield and the local training area, and take the controls with your CFI if you wish.</p></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-<a class="row" href="private-pilot/"><div><h3>Private Pilot</h3><p>45 hours of flight training and 15 hours of ground training in the package. Start from $7,299.</p></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-<a class="row" href="instrument-rating/"><div><h3>Instrument Rating</h3><p>Minimum required flight training, instructor time, and 12 hours of ground training. Start from $6,900.</p></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-<a class="row" href="commercial-pilot/"><div><h3>Commercial Pilot</h3><p>Three simple Commercial packages for pilots building toward professional flying. Start from $5,900.</p></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+<a class="row" href="private-pilot/"><div><h3>Private Pilot</h3><p>45 hours of flight training and 15 hours of ground training in the package.</p></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+<a class="row" href="instrument-rating/"><div><h3>Instrument Rating</h3><p>Minimum required flight training, instructor time, and 12 hours of ground training.</p></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+<a class="row" href="commercial-pilot/"><div><h3>Commercial Pilot</h3><p>Three simple Commercial packages for pilots building toward professional flying.</p></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
 <a class="row" href="pic-time-building/"><div><h3>PIC Time Building</h3><p>Coming from abroad to build pilot-in-command time? Every aircraft in our fleet is available, including the RV-12iS full glass cockpit with autopilot. Incredible unpublished prices.</p></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
 </div>
 </div>
 </section>
 
 <div class="banner">
-<img src="assets/photos/ph-2.jpg" alt="Small aircraft nose and propeller against the sky" loading="lazy" />
-<h2>AIRCRAFT</h2>
+<img src="assets/photos/sportstar.jpg" alt="Training aircraft at sunset" loading="lazy" />
 </div>
 
 <section>
@@ -223,11 +222,11 @@ section{padding:84px 0}
 <div class="label">Packages</div>
 <div class="rows">
 <a class="pkg-row" href="discovery-flight/"><span class="name">Discovery Flight</span><span class="price">$189</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-<a class="pkg-row" href="private-pilot/"><span class="name">Private Pilot</span><span class="price">from $7,299</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-<a class="pkg-row" href="instrument-rating/"><span class="name">Instrument Rating</span><span class="price">from $6,900</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-<a class="pkg-row" href="commercial-pilot/"><span class="name">Commercial Pilot</span><span class="price">from $5,900</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+<a class="pkg-row" href="private-pilot/"><span class="name">Private Pilot</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+<a class="pkg-row" href="instrument-rating/"><span class="name">Instrument Rating</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+<a class="pkg-row" href="commercial-pilot/"><span class="name">Commercial Pilot</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
 </div>
-<p style="margin-top:24px;font-size:16px;color:var(--muted)">Best Value, Standard ($8,750), and Premium ($9,900) packages for every certificate. <strong style="color:var(--ink)">Only the first 35 enrolled students</strong> receive these package prices.</p>
+<p style="margin-top:24px;font-size:16px;color:var(--muted)">Best Value, Standard, and Premium packages for every certificate — see each program page for its prices. <strong style="color:var(--ink)">Only the first 35 enrolled students</strong> receive these package prices.</p>
 </div>
 </section>
 
